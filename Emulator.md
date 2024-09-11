@@ -1,6 +1,6 @@
 # Emulator
 
-An software emulator simulates the hardware and firmware of a computer architecture, running as a computer program on a computer system which may have very different hardware than the system being emulated.
+A software emulator, or "emulator" allows a computer to mimick (or 'emulate') the behavior of a different computer. 
 
 Emulators which are capable of emulating Apple Macintosh systems include:
 
