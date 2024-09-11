@@ -9,7 +9,7 @@
 |Stuffit Deluxe 5.0|||
 |Stuffit Deluxe 5.1|||
 |Stuffit Deluxe 5.1.5||Mac OS 7.1 - 9.x|
-|StuffIt Deluxe™ 5.5|||
+|StuffIt Deluxe 5.5|||
 |5.5.1||System 7.1+ (68020 and up, PowerPC)|
 |6.0.1||Mac OS 8.1+ (PowerPC only)|
 |StuffIt Deluxe v6.5||Mac OS X 10.0 - 10.4.11|
