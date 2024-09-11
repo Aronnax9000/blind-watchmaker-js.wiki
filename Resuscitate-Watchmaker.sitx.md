@@ -16,9 +16,10 @@ Because the file is in Stuffit X (.sitx) format, it must have been created with 
 
 Since the file was prepared on Jan 5, 2015, it can only have been prepared on a PowerPC or Intel based Mac. 
 
-The author (Alan Canon) did himself unpack the file, with no errors, in 2015, using a MacBook running Mac OS X 10.6.8 Snow Leopard.
+The present author (Alan Canon) did, myself, unpack the file, with no errors, in 2015, using a MacBook running Mac OS X 10.6.8 Snow Leopard, indicating that the file can be unpacked by a version of Stuffit no greater than 15.0.7, which is supported only on Mac OS X 10.6.8+.
 
-The above facts indicate that the file was prepared using Stuffit 7.0-15.X
+It is noteworthy that the next earliest release of Stuffit is a "point" release, 15.0.4, supported on Mac OS X 10.5+ Leopard, which can be emulated using [[qemu]]
+
 
 
 
