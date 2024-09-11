@@ -6,7 +6,9 @@ Resuscitate Watchmaker.sitx is a Stuffit file created by Richard Dawkins on Janu
 
  MD5 Hash: 63bce9c884c9b19181f10116e981081c
 
-The file is a Stuffit archive containing source code and executable versions of Richard Dawkins' four Biomorph programs. Included is the Think Pascal Compiler, version 4. A patch for 4.0.2 is included, but appears not to be installed.
+The file is a Stuffit archive containing source code and executable versions of Richard Dawkins' four Biomorph programs. Included is the Think Pascal Compiler, version 4. A patch for 4.0.2 is included, but appears that Richard did not install it. An examination of the 4.0.2 update reveals that the language's Application Programming Interface was undergoing revision and expansion, in anticipation of the release of Mac OS 9, and the new "Carbon" libraries. Since Richard's development was all implemented using the Classic Mac API, it seems clear that, if he was aware of the 4.0.2 update, he did not care to implement it.
+
+'''[FACT TO BE LOCATED: I remember having to do an extensive rewrite of the "Show Animal as Text" feature of Arthromorphs. I think I was trying to get THINK Pascal code to compile under a new compiler (For OS 9?) and so I had to hand-code a widget that would emulate the feature of a text area widget that was supported in Think Pascal 4 but not later.... or do I have it backwards?]'''
 
 The source filesystem was HFS or HFS+. The latest version of the operating system available on that date was Mac OS X 10.10 Yosemite. The next available alternative, APFS Apple File System, was not released until the advent of Mac OS X 10.13 on September 25, 2017, more two years after the file was prepared.
 
